@@ -3,518 +3,320 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  
-  <!-- Primary Meta Tags -->
-  <!-- TODO: Replace with your paper title and author names -->
-  <meta name="title" content="PAPER_TITLE - AUTHOR_NAMES">
-  <!-- TODO: Write a compelling 150-160 character description of your research -->
-  <meta name="description" content="BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS">
-  <!-- TODO: Add 5-10 relevant keywords for your research area -->
-  <meta name="keywords" content="KEYWORD1, KEYWORD2, KEYWORD3, machine learning, computer vision, AI">
-  <!-- TODO: List all authors -->
-  <meta name="author" content="FIRST_AUTHOR_NAME, SECOND_AUTHOR_NAME">
-  <meta name="robots" content="index, follow">
-  <meta name="language" content="English">
-  
-  <!-- Open Graph / Facebook -->
-  <meta property="og:type" content="article">
-  <!-- TODO: Replace with your institution or lab name -->
-  <meta property="og:site_name" content="INSTITUTION_OR_LAB_NAME">
-  <!-- TODO: Same as paper title above -->
-  <meta property="og:title" content="PAPER_TITLE">
-  <!-- TODO: Same as description above -->
-  <meta property="og:description" content="BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS">
-  <!-- TODO: Replace with your actual website URL -->
-  <meta property="og:url" content="https://YOUR_DOMAIN.com/YOUR_PROJECT_PAGE">
-  <!-- TODO: Create a 1200x630px preview image and update path -->
-  <meta property="og:image" content="https://YOUR_DOMAIN.com/static/images/social_preview.png">
+
+  <title>SHARP: Sparse Hierarchical Adaptive Resolution Policy</title>
+  <meta name="description" content="SHARP is an online 3D mapping pipeline where a learned policy spends a hard memory budget on the voxels a robot's route depends on.">
+  <meta name="keywords" content="SHARP, adaptive-resolution mapping, 3D mapping, memory budget, robot navigation, reinforcement learning, voxel map, embodied AI">
+  <meta name="author" content="Marco De Negri, Vassili De Palma, Lorenzo Baggi, Alessio Salvatore, Daniel Barath, Jelena Trisovic">
+  <link rel="canonical" href="https://sharp-nav.github.io/">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="color-scheme" content="light">
+
+  <!-- Open Graph / social cards -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SHARP">
+  <meta property="og:title" content="SHARP: Sparse Hierarchical Adaptive Resolution Policy">
+  <meta property="og:description" content="An online 3D mapping pipeline where a learned policy spends a hard memory budget on the voxels a robot's route depends on.">
+  <meta property="og:url" content="https://sharp-nav.github.io/">
+  <meta property="og:image" content="https://sharp-nav.github.io/static/images/social_preview.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="PAPER_TITLE - Research Preview">
-  <meta property="article:published_time" content="2024-01-01T00:00:00.000Z">
-  <meta property="article:author" content="FIRST_AUTHOR_NAME">
-  <meta property="article:section" content="Research">
-  <meta property="article:tag" content="KEYWORD1">
-  <meta property="article:tag" content="KEYWORD2">
-
-  <!-- Twitter -->
+  <meta property="og:image:alt" content="Three 3D maps of the same room under a 5 MB budget: all coarse, all fine, and SHARP.">
   <meta name="twitter:card" content="summary_large_image">
-  <!-- TODO: Replace with your lab/institution Twitter handle -->
-  <meta name="twitter:site" content="@YOUR_TWITTER_HANDLE">
-  <!-- TODO: Replace with first author's Twitter handle -->
-  <meta name="twitter:creator" content="@AUTHOR_TWITTER_HANDLE">
-  <!-- TODO: Same as paper title above -->
-  <meta name="twitter:title" content="PAPER_TITLE">
-  <!-- TODO: Same as description above -->
-  <meta name="twitter:description" content="BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS">
-  <!-- TODO: Same as social preview image above -->
-  <meta name="twitter:image" content="https://YOUR_DOMAIN.com/static/images/social_preview.png">
-  <meta name="twitter:image:alt" content="PAPER_TITLE - Research Preview">
+  <meta name="twitter:title" content="SHARP: Sparse Hierarchical Adaptive Resolution Policy">
+  <meta name="twitter:description" content="An online 3D mapping pipeline where a learned policy spends a hard memory budget on the voxels a robot's route depends on.">
+  <meta name="twitter:image" content="https://sharp-nav.github.io/static/images/social_preview.png">
 
-  <!-- Academic/Research Specific -->
-  <meta name="citation_title" content="PAPER_TITLE">
-  <meta name="citation_author" content="FIRST_AUTHOR_LAST, FIRST_AUTHOR_FIRST">
-  <meta name="citation_author" content="SECOND_AUTHOR_LAST, SECOND_AUTHOR_FIRST">
-  <meta name="citation_publication_date" content="2024">
-  <meta name="citation_conference_title" content="CONFERENCE_NAME">
-  <meta name="citation_pdf_url" content="https://YOUR_DOMAIN.com/static/pdfs/paper.pdf">
-  
-  <!-- Additional SEO -->
-  <meta name="theme-color" content="#2563eb">
-  <meta name="msapplication-TileColor" content="#2563eb">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="default">
-  
-  <!-- Preconnect for performance -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preconnect" href="https://ajax.googleapis.com">
-  <link rel="preconnect" href="https://documentcloud.adobe.com">
-  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <!-- Google Scholar -->
+  <meta name="citation_title" content="SHARP: Sparse Hierarchical Adaptive Resolution Policy">
+  <meta name="citation_author" content="De Negri, Marco">
+  <meta name="citation_author" content="De Palma, Vassili">
+  <meta name="citation_author" content="Baggi, Lorenzo">
+  <meta name="citation_author" content="Salvatore, Alessio">
+  <meta name="citation_author" content="Barath, Daniel">
+  <meta name="citation_author" content="Trisovic, Jelena">
+  <meta name="citation_publication_date" content="2026">
 
+  <link rel="icon" href="static/images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="static/images/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="static/images/apple-touch-icon.png">
 
-  <!-- TODO: Replace with your paper title and authors -->
-  <title>PAPER_TITLE - AUTHOR_NAMES | Academic Research</title>
-  
-  <!-- Favicon and App Icons -->
-  <link rel="icon" type="image/x-icon" href="static/images/favicon.ico">
-  <link rel="apple-touch-icon" href="static/images/favicon.ico">
-  
-  <!-- Critical CSS - Load synchronously -->
-  <link rel="stylesheet" href="static/css/bulma.min.css">
-  <link rel="stylesheet" href="static/css/index.css">
-  
-  <!-- Non-critical CSS - Load asynchronously -->
-  <link rel="preload" href="static/css/bulma-carousel.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <link rel="preload" href="static/css/bulma-slider.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <link rel="preload" href="static/css/fontawesome.all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <link rel="preload" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  
-  <!-- Fallback for browsers that don't support preload -->
-  <noscript>
-    <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
-    <link rel="stylesheet" href="static/css/bulma-slider.min.css">
-    <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-  </noscript>
-  
-  <!-- Fonts - Optimized loading -->
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  
-  <!-- Defer non-critical JavaScript -->
-  <script defer src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-  <script defer src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
-  <script defer src="static/js/fontawesome.all.min.js"></script>
-  <script defer src="static/js/bulma-carousel.min.js"></script>
-  <script defer src="static/js/bulma-slider.min.js"></script>
-  <script defer src="static/js/index.js"></script>
-  
-  <!-- Structured Data for Academic Papers -->
+  <link rel="preload" href="static/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="static/fonts/inter-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="static/css/style.css">
+  <script defer src="static/js/main.js"></script>
+
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "ScholarlyArticle",
-    "headline": "PAPER_TITLE",
-    "description": "BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS",
+    "headline": "SHARP: Sparse Hierarchical Adaptive Resolution Policy",
+    "description": "An online 3D mapping pipeline where a reinforcement learning policy allocates a hard byte budget across a sparse three-level voxel map.",
+    "url": "https://sharp-nav.github.io/",
+    "image": "https://sharp-nav.github.io/static/images/social_preview.png",
+    "datePublished": "2026",
     "author": [
-      {
-        "@type": "Person",
-        "name": "FIRST_AUTHOR_NAME",
-        "affiliation": {
-          "@type": "Organization",
-          "name": "INSTITUTION_NAME"
-        }
-      },
-      {
-        "@type": "Person",
-        "name": "SECOND_AUTHOR_NAME",
-        "affiliation": {
-          "@type": "Organization",
-          "name": "INSTITUTION_NAME"
-        }
-      }
-    ],
-    "datePublished": "2024-01-01",
-    "publisher": {
-      "@type": "Organization",
-      "name": "CONFERENCE_OR_JOURNAL_NAME"
-    },
-    "url": "https://YOUR_DOMAIN.com/YOUR_PROJECT_PAGE",
-    "image": "https://YOUR_DOMAIN.com/static/images/social_preview.png",
-    "keywords": ["KEYWORD1", "KEYWORD2", "KEYWORD3", "machine learning", "computer vision"],
-    "abstract": "FULL_ABSTRACT_TEXT_HERE",
-    "citation": "BIBTEX_CITATION_HERE",
-    "isAccessibleForFree": true,
-    "license": "https://creativecommons.org/licenses/by/4.0/",
-    "mainEntity": {
-      "@type": "WebPage",
-      "@id": "https://YOUR_DOMAIN.com/YOUR_PROJECT_PAGE"
-    },
-    "about": [
-      {
-        "@type": "Thing",
-        "name": "RESEARCH_AREA_1"
-      },
-      {
-        "@type": "Thing", 
-        "name": "RESEARCH_AREA_2"
-      }
-    ]
-  }
-  </script>
-  
-  <!-- Website/Organization Structured Data -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "INSTITUTION_OR_LAB_NAME",
-    "url": "https://YOUR_INSTITUTION_WEBSITE.com",
-    "logo": "https://YOUR_DOMAIN.com/static/images/favicon.ico",
-    "sameAs": [
-      "https://twitter.com/YOUR_TWITTER_HANDLE",
-      "https://github.com/YOUR_GITHUB_USERNAME"
+      {"@type": "Person", "name": "Marco De Negri", "url": "https://marcodenegri.com/", "affiliation": {"@type": "Organization", "name": "ETH Zurich"}},
+      {"@type": "Person", "name": "Vassili De Palma", "url": "https://vassilidepalma.com/", "affiliation": {"@type": "Organization", "name": "ETH Zurich"}},
+      {"@type": "Person", "name": "Lorenzo Baggi", "url": "https://linktr.ee/lorenzobaggi", "affiliation": {"@type": "Organization", "name": "ETH Zurich"}},
+      {"@type": "Person", "name": "Alessio Salvatore", "url": "https://alessiosalvatore1703-ops.github.io/", "affiliation": {"@type": "Organization", "name": "ETH Zurich"}},
+      {"@type": "Person", "name": "Daniel Barath", "url": "https://danini.github.io/", "affiliation": {"@type": "Organization", "name": "ETH Zurich"}},
+      {"@type": "Person", "name": "Jelena Trisovic", "url": "https://jelenatrisovic.github.io/", "affiliation": {"@type": "Organization", "name": "ETH Zurich"}}
     ]
   }
   </script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-
-  <!-- Scroll to Top Button -->
-  <button class="scroll-to-top" onclick="scrollToTop()" title="Scroll to top" aria-label="Scroll to top">
-    <i class="fas fa-chevron-up"></i>
-  </button>
-
-  <!-- More Works Dropdown -->
-  <div class="more-works-container">
-    <button class="more-works-btn" onclick="toggleMoreWorks()" title="View More Works from Our Lab">
-      <i class="fas fa-flask"></i>
-      More Works
-      <i class="fas fa-chevron-down dropdown-arrow"></i>
-    </button>
-    <div class="more-works-dropdown" id="moreWorksDropdown">
-      <div class="dropdown-header">
-        <h4>More Works from Our Lab</h4>
-        <button class="close-btn" onclick="toggleMoreWorks()">
-          <i class="fas fa-times"></i>
-        </button>
-      </div>
-      <div class="works-list">
-        <!-- TODO: Replace with your lab's related works -->
-        <a href="https://arxiv.org/abs/PAPER_ID_1" class="work-item" target="_blank">
-          <div class="work-info">
-            <!-- TODO: Replace with actual paper title -->
-            <h5>Paper Title 1</h5>
-            <!-- TODO: Replace with brief description -->
-            <p>Brief description of the work and its main contribution.</p>
-            <!-- TODO: Replace with venue and year -->
-            <span class="work-venue">Conference/Journal 2024</span>
-          </div>
-          <i class="fas fa-external-link-alt"></i>
-        </a>
-        <!-- TODO: Add more related works or remove extra items -->
-        <a href="https://arxiv.org/abs/PAPER_ID_2" class="work-item" target="_blank">
-          <div class="work-info">
-            <h5>Paper Title 2</h5>
-            <p>Brief description of the work and its main contribution.</p>
-            <span class="work-venue">Conference/Journal 2023</span>
-          </div>
-          <i class="fas fa-external-link-alt"></i>
-        </a>
-        <a href="https://arxiv.org/abs/PAPER_ID_3" class="work-item" target="_blank">
-          <div class="work-info">
-            <h5>Paper Title 3</h5>
-            <p>Brief description of the work and its main contribution.</p>
-            <span class="work-venue">Conference/Journal 2023</span>
-          </div>
-          <i class="fas fa-external-link-alt"></i>
-        </a>
-      </div>
+  <!-- ───────────── Navigation ───────────── -->
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="#top" aria-label="SHARP, back to top">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path fill="#56b4e9" d="M16 3 27.3 9.5 16 16 4.7 9.5z"/><path fill="#e69f00" d="M4.7 9.5 16 16v13L4.7 22.5z"/><path fill="#cc79a7" d="M27.3 9.5v13L16 29V16z"/><path fill="none" stroke="#fff" stroke-width="1.3" stroke-linejoin="round" d="M4.7 9.5 16 16l11.3-6.5M16 16v13"/></svg>
+        <span class="brand-name">SHARP</span>
+      </a>
+      <nav class="nav-links" aria-label="Sections">
+        <a href="#abstract">Abstract</a>
+        <a href="#video">Video</a>
+        <a href="#results">Results</a>
+        <a href="#bibtex">BibTeX</a>
+      </nav>
     </div>
-  </div>
+  </header>
 
-  <main id="main-content">
-  <section class="hero">
-    <div class="hero-body">
-      <div class="container is-max-desktop">
-        <div class="columns is-centered">
-          <div class="column has-text-centered">
-            <!-- TODO: Replace with your paper title -->
-            <h1 class="title is-1 publication-title">Academic Project Page</h1>
-            <div class="is-size-5 publication-authors">
-              <!-- TODO: Replace with your paper authors and their personal links -->
-              <span class="author-block">
-                <a href="FIRST AUTHOR PERSONAL LINK" target="_blank">First Author</a><sup>*</sup>,</span>
-                <span class="author-block">
-                  <a href="SECOND AUTHOR PERSONAL LINK" target="_blank">Second Author</a><sup>*</sup>,</span>
-                  <span class="author-block">
-                    <a href="THIRD AUTHOR PERSONAL LINK" target="_blank">Third Author</a>
-                  </span>
-                  </div>
+  <main id="main">
 
-                  <div class="is-size-5 publication-authors">
-                    <!-- TODO: Replace with your institution and conference/journal info -->
-                    <span class="author-block">Institution Name<br>Conference name and year</span>
-                    <!-- TODO: Remove this line if no equal contribution -->
-                    <span class="eql-cntrb"><small><br><sup>*</sup>Indicates Equal Contribution</small></span>
-                  </div>
+    <!-- ───────────── Title block ───────────── -->
+    <section class="hero" id="top">
+      <div class="wrap">
+        <h1 class="title">
+          <span class="title-name">SHARP<span class="visually-hidden">:</span></span>
+          <span class="title-sub">Sparse Hierarchical Adaptive Resolution Policy</span>
+        </h1>
 
-                  <div class="column has-text-centered">
-                    <div class="publication-links">
-                         <!-- TODO: Update with your arXiv paper ID -->
-                      <span class="link-block">
-                        <a href="https://arxiv.org/pdf/<ARXIV PAPER ID>.pdf" target="_blank"
-                        class="external-link button is-normal is-rounded is-dark">
-                        <span class="icon">
-                          <i class="fas fa-file-pdf"></i>
-                        </span>
-                        <span>Paper</span>
-                      </a>
-                    </span>
+        <p class="authors">
+          <span class="author"><a href="https://marcodenegri.com/" target="_blank" rel="noopener">Marco De Negri</a><sup>*</sup>,</span>
+          <span class="author"><a href="https://vassilidepalma.com/" target="_blank" rel="noopener">Vassili De Palma</a><sup>*</sup>,</span>
+          <span class="author"><a href="https://linktr.ee/lorenzobaggi" target="_blank" rel="noopener">Lorenzo Baggi</a>,</span>
+          <span class="author"><a href="https://alessiosalvatore1703-ops.github.io/" target="_blank" rel="noopener">Alessio Salvatore</a>,</span>
+          <span class="author"><a href="https://danini.github.io/" target="_blank" rel="noopener">Daniel Barath</a>,</span>
+          <span class="author"><a href="https://jelenatrisovic.github.io/" target="_blank" rel="noopener">Jelena Trisovic</a></span>
+        </p>
+        <p class="affiliation">ETH Zurich</p>
+        <p class="equal"><sup>*</sup>Equal contribution</p>
+        <!-- Venue line: once the paper has a venue, add e.g. <p class="venue">Conference Name 2027</p> here. -->
 
-                    <!-- TODO: Add your supplementary material PDF or remove this section -->
-                    <span class="link-block">
-                      <a href="static/pdfs/supplementary_material.pdf" target="_blank"
-                      class="external-link button is-normal is-rounded is-dark">
-                      <span class="icon">
-                        <i class="fas fa-file-pdf"></i>
-                      </span>
-                      <span>Supplementary</span>
-                    </a>
-                  </span>
-
-                  <!-- TODO: Replace with your GitHub repository URL -->
-                  <span class="link-block">
-                    <a href="https://github.com/YOUR REPO HERE" target="_blank"
-                    class="external-link button is-normal is-rounded is-dark">
-                    <span class="icon">
-                      <i class="fab fa-github"></i>
-                    </span>
-                    <span>Code</span>
-                  </a>
-                </span>
-
-                <!-- TODO: Update with your arXiv paper ID -->
-                <span class="link-block">
-                  <a href="https://arxiv.org/abs/<ARXIV PAPER ID>" target="_blank"
-                  class="external-link button is-normal is-rounded is-dark">
-                  <span class="icon">
-                    <i class="ai ai-arxiv"></i>
-                  </span>
-                  <span>arXiv</span>
-                </a>
-              </span>
-            </div>
-          </div>
+        <div class="actions">
+          <!-- The paper is not public yet. When it is, replace this <span> with a link, e.g.
+               <a class="btn" href="https://arxiv.org/abs/…" target="_blank" rel="noopener"> … <span>Paper</span></a>
+               and add <meta name="citation_pdf_url" content="…"> next to the other citation_* tags. -->
+          <span class="btn is-pending" aria-disabled="true" title="The paper will be available soon">
+            <svg class="logo-arxiv" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3.8423 0a1.0037 1.0037 0 0 0-.922.6078c-.1536.3687-.0438.6275.2938 1.1113l6.9185 8.3597-1.0223 1.1058a1.0393 1.0393 0 0 0 .003 1.4229l1.2292 1.3135-5.4391 6.4444c-.2803.299-.4538.823-.2971 1.1986a1.0253 1.0253 0 0 0 .9585.635.9133.9133 0 0 0 .6891-.3405l5.783-6.126 7.4902 8.0051a.8527.8527 0 0 0 .6835.2597.9575.9575 0 0 0 .8777-.6138c.1577-.377-.017-.7502-.306-1.1407l-7.0518-8.3418 1.0632-1.13a.9626.9626 0 0 0 .0089-1.3165L4.6336.4639s-.3733-.4535-.768-.463zm0 .272h.0166c.2179.0052.4874.2715.5644.3639l.005.006.0052.0055 10.169 10.9905a.6915.6915 0 0 1-.0072.945l-1.0666 1.133-1.4982-1.7724-8.5994-10.39c-.3286-.472-.352-.6183-.2592-.841a.7307.7307 0 0 1 .6704-.4401Zm14.341 1.5701a.877.877 0 0 0-.6554.2418l-5.6962 6.1584 1.6944 1.8319 5.3089-6.5138c.3251-.4335.479-.6603.3247-1.0292a1.1205 1.1205 0 0 0-.9763-.689zm-7.6557 12.2823 1.3186 1.4135-5.7864 6.1295a.6494.6494 0 0 1-.4959.26.7516.7516 0 0 1-.706-.4669c-.1119-.2682.0359-.6864.2442-.9083l.0051-.0055.0047-.0055z"/></svg>
+            <span>Paper</span><span class="tag">soon</span>
+          </span>
+          <!-- Code is not released yet. When it is, replace this <span> with:
+               <a class="btn" href="https://github.com/sharp-nav/sharp" target="_blank" rel="noopener"> … <span>Code</span></a> -->
+          <span class="btn is-pending" aria-disabled="true" title="Code and checkpoint will be published">
+            <svg class="logo-github" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+            <span>Code</span><span class="tag">soon</span>
+          </span>
+          <!-- The checkpoint is not released yet. When it is, replace this <span> with:
+               <a class="btn" href="https://huggingface.co/…" target="_blank" rel="noopener"> … <span>Model</span></a> -->
+          <span class="btn is-pending" aria-disabled="true" title="The model checkpoint will be published">
+            <svg class="logo-color" viewBox="0 0 95 88" aria-hidden="true"><path fill="#FFD21E" d="M47.21 76.5a34.75 34.75 0 1 0 0-69.5 34.75 34.75 0 0 0 0 69.5Z"/><path fill="#FF9D0B" d="M81.96 41.75a34.75 34.75 0 1 0-69.5 0 34.75 34.75 0 0 0 69.5 0Zm-73.5 0a38.75 38.75 0 1 1 77.5 0 38.75 38.75 0 0 1-77.5 0Z"/><path fill="#3A3B45" d="M58.5 32.3c1.28.44 1.78 3.06 3.07 2.38a5 5 0 1 0-6.76-2.07c.61 1.15 2.55-.72 3.7-.32ZM34.95 32.3c-1.28.44-1.79 3.06-3.07 2.38a5 5 0 1 1 6.76-2.07c-.61 1.15-2.56-.72-3.7-.32Z"/><path fill="#FF323D" d="M46.96 56.29c9.83 0 13-8.76 13-13.26 0-2.34-1.57-1.6-4.09-.36-2.33 1.15-5.46 2.74-8.9 2.74-7.19 0-13-6.88-13-2.38s3.16 13.26 13 13.26Z"/><path fill="#3A3B45" fill-rule="evenodd" clip-rule="evenodd" d="M39.43 54a8.7 8.7 0 0 1 5.3-4.49c.4-.12.81.57 1.24 1.28.4.68.82 1.37 1.24 1.37.45 0 .9-.68 1.33-1.35.45-.7.89-1.38 1.32-1.25a8.61 8.61 0 0 1 5 4.17c3.73-2.94 5.1-7.74 5.1-10.7 0-2.34-1.57-1.6-4.09-.36l-.14.07c-2.31 1.15-5.39 2.67-8.77 2.67s-6.45-1.52-8.77-2.67c-2.6-1.29-4.23-2.1-4.23.29 0 3.05 1.46 8.06 5.47 10.97Z"/><path fill="#FF9D0B" d="M70.71 37a3.25 3.25 0 1 0 0-6.5 3.25 3.25 0 0 0 0 6.5ZM24.21 37a3.25 3.25 0 1 0 0-6.5 3.25 3.25 0 0 0 0 6.5ZM17.52 48c-1.62 0-3.06.66-4.07 1.87a5.97 5.97 0 0 0-1.33 3.76 7.1 7.1 0 0 0-1.94-.3c-1.55 0-2.95.59-3.94 1.66a5.8 5.8 0 0 0-.8 7 5.3 5.3 0 0 0-1.79 2.82c-.24.9-.48 2.8.8 4.74a5.22 5.22 0 0 0-.37 5.02c1.02 2.32 3.57 4.14 8.52 6.1 3.07 1.22 5.89 2 5.91 2.01a44.33 44.33 0 0 0 10.93 1.6c5.86 0 10.05-1.8 12.46-5.34 3.88-5.69 3.33-10.9-1.7-15.92-2.77-2.78-4.62-6.87-5-7.77-.78-2.66-2.84-5.62-6.25-5.62a5.7 5.7 0 0 0-4.6 2.46c-1-1.26-1.98-2.25-2.86-2.82A7.4 7.4 0 0 0 17.52 48Zm0 4c.51 0 1.14.22 1.82.65 2.14 1.36 6.25 8.43 7.76 11.18.5.92 1.37 1.31 2.14 1.31 1.55 0 2.75-1.53.15-3.48-3.92-2.93-2.55-7.72-.68-8.01.08-.02.17-.02.24-.02 1.7 0 2.45 2.93 2.45 2.93s2.2 5.52 5.98 9.3c3.77 3.77 3.97 6.8 1.22 10.83-1.88 2.75-5.47 3.58-9.16 3.58-3.81 0-7.73-.9-9.92-1.46-.11-.03-13.45-3.8-11.76-7 .28-.54.75-.76 1.34-.76 2.38 0 6.7 3.54 8.57 3.54.41 0 .7-.17.83-.6.79-2.85-12.06-4.05-10.98-8.17.2-.73.71-1.02 1.44-1.02 3.14 0 10.2 5.53 11.68 5.53.11 0 .2-.03.24-.1.74-1.2.33-2.04-4.9-5.2-5.21-3.16-8.88-5.06-6.8-7.33.24-.26.58-.38 1-.38 3.17 0 10.66 6.82 10.66 6.82s2.02 2.1 3.25 2.1c.28 0 .52-.1.68-.38.86-1.46-8.06-8.22-8.56-11.01-.34-1.9.24-2.85 1.31-2.85Z"/><path fill="#FFD21E" d="M38.6 76.69c2.75-4.04 2.55-7.07-1.22-10.84-3.78-3.77-5.98-9.3-5.98-9.3s-.82-3.2-2.69-2.9c-1.87.3-3.24 5.08.68 8.01 3.91 2.93-.78 4.92-2.29 2.17-1.5-2.75-5.62-9.82-7.76-11.18-2.13-1.35-3.63-.6-3.13 2.2.5 2.79 9.43 9.55 8.56 11-.87 1.47-3.93-1.71-3.93-1.71s-9.57-8.71-11.66-6.44c-2.08 2.27 1.59 4.17 6.8 7.33 5.23 3.16 5.64 4 4.9 5.2-.75 1.2-12.28-8.53-13.36-4.4-1.08 4.11 11.77 5.3 10.98 8.15-.8 2.85-9.06-5.38-10.74-2.18-1.7 3.21 11.65 6.98 11.76 7.01 4.3 1.12 15.25 3.49 19.08-2.12Z"/><path fill="#FF9D0B" d="M77.4 48c1.62 0 3.07.66 4.07 1.87a5.97 5.97 0 0 1 1.33 3.76 7.1 7.1 0 0 1 1.95-.3c1.55 0 2.95.59 3.94 1.66a5.8 5.8 0 0 1 .8 7 5.3 5.3 0 0 1 1.78 2.82c.24.9.48 2.8-.8 4.74a5.22 5.22 0 0 1 .37 5.02c-1.02 2.32-3.57 4.14-8.51 6.1-3.08 1.22-5.9 2-5.92 2.01a44.33 44.33 0 0 1-10.93 1.6c-5.86 0-10.05-1.8-12.46-5.34-3.88-5.69-3.33-10.9 1.7-15.92 2.78-2.78 4.63-6.87 5.01-7.77.78-2.66 2.83-5.62 6.24-5.62a5.7 5.7 0 0 1 4.6 2.46c1-1.26 1.98-2.25 2.87-2.82A7.4 7.4 0 0 1 77.4 48Zm0 4c-.51 0-1.13.22-1.82.65-2.13 1.36-6.25 8.43-7.76 11.18a2.43 2.43 0 0 1-2.14 1.31c-1.54 0-2.75-1.53-.14-3.48 3.91-2.93 2.54-7.72.67-8.01a1.54 1.54 0 0 0-.24-.02c-1.7 0-2.45 2.93-2.45 2.93s-2.2 5.52-5.97 9.3c-3.78 3.77-3.98 6.8-1.22 10.83 1.87 2.75 5.47 3.58 9.15 3.58 3.82 0 7.73-.9 9.93-1.46.1-.03 13.45-3.8 11.76-7-.29-.54-.75-.76-1.34-.76-2.38 0-6.71 3.54-8.57 3.54-.42 0-.71-.17-.83-.6-.8-2.85 12.05-4.05 10.97-8.17-.19-.73-.7-1.02-1.44-1.02-3.14 0-10.2 5.53-11.68 5.53-.1 0-.19-.03-.23-.1-.74-1.2-.34-2.04 4.88-5.2 5.23-3.16 8.9-5.06 6.8-7.33-.23-.26-.57-.38-.98-.38-3.18 0-10.67 6.82-10.67 6.82s-2.02 2.1-3.24 2.1a.74.74 0 0 1-.68-.38c-.87-1.46 8.05-8.22 8.55-11.01.34-1.9-.24-2.85-1.31-2.85Z"/><path fill="#FFD21E" d="M56.33 76.69c-2.75-4.04-2.56-7.07 1.22-10.84 3.77-3.77 5.97-9.3 5.97-9.3s.82-3.2 2.7-2.9c1.86.3 3.23 5.08-.68 8.01-3.92 2.93.78 4.92 2.28 2.17 1.51-2.75 5.63-9.82 7.76-11.18 2.13-1.35 3.64-.6 3.13 2.2-.5 2.79-9.42 9.55-8.55 11 .86 1.47 3.92-1.71 3.92-1.71s9.58-8.71 11.66-6.44c2.08 2.27-1.58 4.17-6.8 7.33-5.23 3.16-5.63 4-4.9 5.2.75 1.2 12.28-8.53 13.36-4.4 1.08 4.11-11.76 5.3-10.97 8.15.8 2.85 9.05-5.38 10.74-2.18 1.69 3.21-11.65 6.98-11.76 7.01-4.31 1.12-15.26 3.49-19.08-2.12Z"/></svg>
+            <span>Model</span><span class="tag">soon</span>
+          </span>
+          <a class="btn" href="#video">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M6.75 5.6v4.8L10.6 8z" fill="currentColor"/></svg>
+            <span>Video</span>
+          </a>
+          <a class="btn" href="#bibtex">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 2.5c-1.4 0-2 .7-2 2v1.6c0 .9-.4 1.5-1.4 1.9 1 .4 1.4 1 1.4 1.9v1.6c0 1.3.6 2 2 2M10.5 2.5c1.4 0 2 .7 2 2v1.6c0 .9.4 1.5 1.4 1.9-1 .4-1.4 1-1.4 1.9v1.6c0 1.3-.6 2-2 2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>BibTeX</span>
+          </a>
         </div>
       </div>
-    </div>
-  </div>
-</section>
+    </section>
 
+    <!-- ───────────── Teaser ───────────── -->
+    <section class="teaser">
+      <div class="wrap">
+        <figure class="figure">
+          <a href="static/images/teaser.svg" target="_blank" rel="noopener" aria-label="Open figure at full size (vector)">
+            <img src="static/images/teaser.webp" width="2010" height="1080" fetchpriority="high"
+                 alt="Three top-down 3D voxel maps of the same room under a 5 MB budget. All coarse, 1.6 MB: the path is blocked. All fine, 31.2 MB: over budget. SHARP, 4.9 MB: the robot reaches its goals.">
+          </a>
+          <figcaption class="tagline">SHARP learns to spend resources only where the task needs them.</figcaption>
+        </figure>
+      </div>
+    </section>
 
-<!-- Teaser video-->
-<section class="hero teaser">
-  <div class="container is-max-desktop">
-    <div class="hero-body">
-      <!-- TODO: Replace with your teaser video -->
-      <video poster="" id="tree" autoplay controls muted loop height="100%" preload="metadata">
-        <!-- TODO: Add your video file path here -->
-        <source src="static/videos/banner_video.mp4" type="video/mp4">
-      </video>
-      <!-- TODO: Replace with your video description -->
-      <h2 class="subtitle has-text-centered">
-        Aliquam vitae elit ullamcorper tellus egestas pellentesque. Ut lacus tellus, maximus vel lectus at, placerat pretium mi. Maecenas dignissim tincidunt vestibulum. Sed consequat hendrerit nisl ut maximus. 
-      </h2>
-    </div>
-  </div>
-</section>
-<!-- End teaser video -->
+    <!-- ───────────── Abstract ───────────── -->
+    <section class="section" id="abstract">
+      <div class="wrap narrow">
+        <h2>Abstract</h2>
+        <p class="abstract">
+          Robots must build 3D maps online within strict onboard memory limits. Fixed-resolution maps store observed
+          space at the finest required scale, while adaptive methods refine geometrically or semantically complex
+          surfaces. However, complexity does not reflect navigation relevance. A coarse voxel in a plain doorway barely
+          alters reconstruction yet blocks the route. Here we present SHARP, an online 3D mapping pipeline where a
+          reinforcement learning policy allocates a hard byte budget across a sparse three-level voxel map. At each
+          step, the policy coarsens and refines fractions of columns ranked by route value per byte, while an admission
+          guard enforces the budget. Trained on HM3D point-goal episodes from route-level rewards, one policy serves
+          point-goal and object-goal navigation across budgets and transfers zero-shot to unseen HM3D, MP3D, and Gibson
+          scenes. At a 2&nbsp;MB budget, SHARP solves 94.7% of point-goal episodes, beating complexity-driven mapping
+          (42.0%) and a greedy allocator (64.2%) by freeing low-value memory early. Code and checkpoint will be
+          published.
+        </p>
+      </div>
+    </section>
 
-<!-- Paper abstract -->
-<section class="section hero is-light">
-  <div class="container is-max-desktop">
-    <div class="columns is-centered has-text-centered">
-      <div class="column is-four-fifths">
-        <h2 class="title is-3">Abstract</h2>
-        <div class="content has-text-justified">
-          <!-- TODO: Replace with your paper abstract -->
+    <!-- ───────────── Video ───────────── -->
+    <section class="section" id="video">
+      <div class="wrap">
+        <div class="narrow">
+          <h2>Video</h2>
+        </div>
+        <div class="player">
+          <video id="explainer" controls playsinline preload="metadata"
+                 poster="static/images/video_poster.webp" width="1920" height="1080">
+            <source src="static/videos/sharp_explainer.mp4" type="video/mp4">
+            Your browser cannot play this video.
+            <a href="static/videos/sharp_explainer.mp4">Download the video (MP4)</a>.
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────── Results ───────────── -->
+    <section class="section" id="results">
+      <div class="wrap">
+        <div class="narrow">
+          <h2>Results</h2>
+        </div>
+
+        <figure class="figure">
+          <a href="static/images/maps.webp" target="_blank" rel="noopener" aria-label="Open figure at full size">
+            <img src="static/images/maps.webp" width="2400" height="969" loading="lazy" decoding="async"
+                 alt="Five maps of one episode side by side: All coarse, SHARP at 2 MB, SHARP at 8 MB, SHARP at 64 MB, and All fine. The top row shows the 2D planner map and the bottom row the 3D voxel map.">
+          </a>
+          <figcaption>
+            <strong>Maps across memory budgets.</strong>
+            Example of an HM3D episode mapped by unbounded <em>All coarse</em> (20&nbsp;cm) and <em>All fine</em> (5&nbsp;cm)
+            baselines and by SHARP at 2, 8, and 64&nbsp;MB. Top: 2D planner map (occupancy above diagonal, voxel size
+            below). Bottom: 3D voxel map up to 1&nbsp;m height. <em>All coarse</em> seals the doorway and strands the
+            robot, whereas SHARP keeps fine doorway voxels along the route even at 2&nbsp;MB.
+          </figcaption>
+        </figure>
+
+        <!-- Baselines -->
+        <div class="narrow">
+          <h3 class="subhead">Comparison with baselines</h3>
           <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin ullamcorper tellus sed ante aliquam tempus. Etiam porttitor urna feugiat nibh elementum, et tempor dolor mattis. Donec accumsan enim augue, a vulputate nisi sodales sit amet. Proin bibendum ex eget mauris cursus euismod nec et nibh. Maecenas ac gravida ante, nec cursus dui. Vivamus purus nibh, placerat ac purus eget, sagittis vestibulum metus. Sed vestibulum bibendum lectus gravida commodo. Pellentesque auctor leo vitae sagittis suscipit.
+            We evaluate point-goal navigation in Habitat on 243 resolution-sensitive test episodes from unseen HM3D,
+            MP3D, and Gibson scenes: episodes that an unbounded fine map solves and an unbounded coarse map fails. The
+            policy is trained only on HM3D, and the same weights run unchanged on all three datasets. Pooled over
+            them, SHARP leads across tight budgets from 1 to 8&nbsp;MB without per-budget tuning.
+          </p>
+        </div>
+
+        <figure class="figure plot">
+          <a href="static/images/results.svg" target="_blank" rel="noopener" aria-label="Open figure at full size">
+            <img src="static/images/results.svg" width="984" height="616" loading="lazy" decoding="async"
+                 alt="Line chart of success rate against memory budget, from 1 MB to 128 MB and unbounded, for SHARP and nine baselines. SHARP stays between about 88% and 100% and is the highest curve at budgets from 1 to 8 MB.">
+          </a>
+          <figcaption>
+            <strong>Success rate across memory budgets.</strong>
+            Pooled point-goal results over all 243 test episodes from HM3D, MP3D, and Gibson, with the guard at every
+            finite budget. Markers at ∞ denote unbounded runs. Circled SHARP points are budgets not used in training.
+          </figcaption>
+        </figure>
+
+        <!-- Object-goal -->
+        <div class="narrow">
+          <h3 class="subhead">Zero-shot transfer to object-goal navigation</h3>
+          <p>
+            The policy also transfers to a task it never trained on. Placed inside the PEANUT object-goal navigation
+            pipeline with the same weights, SHARP outperforms all baselines in the memory-critical regime of 1 to
+            8&nbsp;MB, and ties the best baselines at 64&nbsp;MB.
+          </p>
+        </div>
+
+        <figure class="table-figure wide">
+          <div class="table-scroll">
+            <table class="data">
+              <thead>
+                <tr>
+                  <th scope="col" class="l">Budget (MB)</th>
+                  <th scope="col">1</th><th scope="col">2</th><th scope="col">4</th><th scope="col">8</th><th scope="col">64</th><th scope="col">∞</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Budget cut</th><td>18.4</td><td>19.8</td><td>34.5</td><td>62.4</td><td class="best">75.1</td><td>100.0</td></tr>
+                <tr><th scope="row">Reserve rule</th><td>9.3</td><td>11.3</td><td>28.2</td><td>62.4</td><td class="best">75.1</td><td>100.0</td></tr>
+                <tr><th scope="row">Fine near, coarse far</th><td>2.3</td><td>11.9</td><td>27.4</td><td>52.3</td><td>70.9</td><td>71.2</td></tr>
+                <tr><th scope="row">Fine near, erase far</th><td>10.7</td><td>22.0</td><td>37.3</td><td>42.1</td><td>40.4</td><td>40.4</td></tr>
+                <tr><th scope="row">Random actions</th><td>10.2</td><td>13.6</td><td>24.6</td><td>37.6</td><td>50.0</td><td>50.8</td></tr>
+                <tr><th scope="row">MAP-ADAPT</th><td>1.7</td><td>2.5</td><td>5.1</td><td>20.1</td><td>50.0</td><td>50.0</td></tr>
+                <tr><th scope="row">All fine</th><td>0.3</td><td>0.6</td><td>0.8</td><td>2.3</td><td>50.8</td><td>100.0</td></tr>
+                <tr><th scope="row">All medium</th><td>1.1</td><td>2.5</td><td>5.6</td><td>15.0</td><td>74.9</td><td>74.9</td></tr>
+                <tr><th scope="row">All coarse</th><td>2.5</td><td>1.7</td><td>2.5</td><td>1.1</td><td>0.0</td><td>0.0</td></tr>
+                <tr class="ours"><th scope="row">SHARP</th><td class="best">34.5</td><td class="best">44.4</td><td class="best">56.5</td><td class="best">66.1</td><td>74.6</td><td>100.0</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <figcaption>
+            <strong>Zero-shot transfer to object-goal navigation.</strong>
+            Pooled SR (%) of the point-goal-trained policy on object-goal navigation over all 354 resolution-sensitive
+            episodes. Column ∞: no memory budget. Best per finite budget in bold.
+          </figcaption>
+        </figure>
+
+        <!-- Real systems -->
+        <div class="narrow">
+          <h3 class="subhead">Real-system feasibility</h3>
+          <p>
+            SHARP runs in real time on the CPU alone: one step at 8&nbsp;MB takes 160&nbsp;ms on 8 cores, of which the
+            policy network accounts for 0.6&nbsp;ms. Under Redwood RGB-D depth noise it loses less than 8 success-rate
+            points. With poses from RGB-D cuVSLAM and noisy actuation, drift lowers success by a similar amount for
+            SHARP and for an unbounded fine map, and from 8&nbsp;MB upward SHARP is on par with the unbounded map.
+          </p>
+          <p class="more">
+            Ablations, full per-budget sweeps, results on the full unfiltered test sets, perturbed starts, a runtime
+            breakdown, and scaling results are in the paper and its supplementary material.
           </p>
         </div>
       </div>
-    </div>
-  </div>
-</section>
-<!-- End paper abstract -->
+    </section>
 
-
-<!-- Image carousel -->
-<section class="hero is-small">
-  <div class="hero-body">
-    <div class="container">
-      <div id="results-carousel" class="carousel results-carousel">
-       <div class="item">
-        <!-- TODO: Replace with your research result images -->
-        <img src="static/images/carousel1.jpg" alt="First research result visualization" loading="lazy"/>
-        <!-- TODO: Replace with description of this result -->
-        <h2 class="subtitle has-text-centered">
-          First image description.
-        </h2>
-      </div>
-      <div class="item">
-        <!-- Your image here -->
-        <img src="static/images/carousel2.jpg" alt="Second research result visualization" loading="lazy"/>
-        <h2 class="subtitle has-text-centered">
-          Second image description.
-        </h2>
-      </div>
-      <div class="item">
-        <!-- Your image here -->
-        <img src="static/images/carousel3.jpg" alt="Third research result visualization" loading="lazy"/>
-        <h2 class="subtitle has-text-centered">
-         Third image description.
-       </h2>
-     </div>
-     <div class="item">
-      <!-- Your image here -->
-      <img src="static/images/carousel4.jpg" alt="Fourth research result visualization" loading="lazy"/>
-      <h2 class="subtitle has-text-centered">
-        Fourth image description.
-      </h2>
-    </div>
-  </div>
-</div>
-</div>
-</section>
-<!-- End image carousel -->
-
-
-
-
-<!-- Youtube video -->
-<section class="hero is-small is-light">
-  <div class="hero-body">
-    <div class="container">
-      <!-- Paper video. -->
-      <h2 class="title is-3">Video Presentation</h2>
-      <div class="columns is-centered has-text-centered">
-        <div class="column is-four-fifths">
-          
-          <div class="publication-video">
-            <!-- TODO: Replace with your YouTube video ID -->
-            <iframe src="https://www.youtube.com/embed/JkaxUblCGz0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-<!-- End youtube video -->
-
-
-<!-- Video carousel -->
-<section class="hero is-small">
-  <div class="hero-body">
-    <div class="container">
-      <h2 class="title is-3">Another Carousel</h2>
-      <div id="results-carousel" class="carousel results-carousel">
-        <div class="item item-video1">
-          <!-- TODO: Add poster image for better preview -->
-          <video poster="" id="video1" controls muted loop height="100%" preload="metadata">
-            <!-- Your video file here -->
-            <source src="static/videos/carousel1.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="item item-video2">
-          <!-- TODO: Add poster image for better preview -->
-          <video poster="" id="video2" controls muted loop height="100%" preload="metadata">
-            <!-- Your video file here -->
-            <source src="static/videos/carousel2.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="item item-video3">
-          <!-- TODO: Add poster image for better preview -->
-          <video poster="" id="video3" controls muted loop height="100%" preload="metadata">
-            <!-- Your video file here -->
-            <source src="static/videos/carousel3.mp4" type="video/mp4">
-          </video>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-<!-- End video carousel -->
-
-
-
-
-
-
-<!-- Paper poster -->
-<section class="hero is-small is-light">
-  <div class="hero-body">
-    <div class="container">
-      <h2 class="title">Poster</h2>
-
-      <!-- TODO: Replace with your poster PDF -->
-      <iframe  src="static/pdfs/sample.pdf" width="100%" height="550">
-          </iframe>
-        
-      </div>
-    </div>
-  </section>
-<!--End paper poster -->
-
-
-
-<!--BibTex citation -->
-  <section class="section" id="BibTeX">
-    <div class="container is-max-desktop content">
-      <div class="bibtex-header">
-        <h2 class="title">BibTeX</h2>
-        <button class="copy-bibtex-btn" onclick="copyBibTeX()" title="Copy BibTeX to clipboard">
-          <i class="fas fa-copy"></i>
-          <span class="copy-text">Copy</span>
-        </button>
-      </div>
-      <pre id="bibtex-code"><code>@article{YourPaperKey2024,
-  title={Your Paper Title Here},
-  author={First Author and Second Author and Third Author},
-  journal={Conference/Journal Name},
-  year={2024},
-  url={https://your-domain.com/your-project-page}
+    <!-- ───────────── BibTeX ───────────── -->
+    <section class="section" id="bibtex">
+      <div class="wrap narrow">
+        <h2>BibTeX</h2>
+        <div class="bibtex">
+          <button type="button" class="copy" id="copy-bibtex" aria-label="Copy BibTeX to clipboard">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="5.25" y="5.25" width="8" height="8.5" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M10.75 5.25v-1.5a1.5 1.5 0 0 0-1.5-1.5h-5a1.5 1.5 0 0 0-1.5 1.5v5.5a1.5 1.5 0 0 0 1.5 1.5h1" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+            <span class="copy-label">Copy</span>
+          </button>
+<pre id="bibtex-code"><code>@misc{sharp2026,
+  title  = {{SHARP}: Sparse Hierarchical Adaptive Resolution Policy},
+  author = {De Negri, Marco and De Palma, Vassili and Baggi, Lorenzo and
+            Salvatore, Alessio and Barath, Daniel and Trisovic, Jelena},
+  year   = {2026},
+  note   = {Preprint},
+  url    = {https://sharp-nav.github.io}
 }</code></pre>
-    </div>
-</section>
-<!--End BibTex citation -->
+        </div>
+      </div>
+    </section>
 
+  </main>
 
   <footer class="footer">
-  <div class="container">
-    <div class="columns is-centered">
-      <div class="column is-8">
-        <div class="content">
-
-          <p>
-            This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a> which was adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
-            You are free to borrow the source code of this website, we just ask that you link back to this page in the footer. <br> This website is licensed under a <a rel="license"  href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative
-            Commons Attribution-ShareAlike 4.0 International License</a>.
-          </p>
-
-        </div>
-      </div>
+    <div class="wrap">
+      <p>SHARP: Sparse Hierarchical Adaptive Resolution Policy · ETH Zurich · 2026</p>
     </div>
-  </div>
-</footer>
-
-<!-- Statcounter tracking code -->
-  
-<!-- You can add a tracker to track page visits by creating an account at statcounter.com -->
-
-    <!-- End of Statcounter Code -->
-
-  </body>
-  </html>
+  </footer>
+</body>
+</html>

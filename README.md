@@ -1,80 +1,75 @@
-# Academic Project Page Template
+# SHARP project page
 
-> **Update (September 2025)**: This template has been modernized with better design, SEO, and mobile support. For the original version, see the [original-version branch](https://github.com/eliahuhorwitz/Academic-project-page-template/tree/original-version).
+Source of [sharp-nav.github.io](https://sharp-nav.github.io), the project page for
+**SHARP: Sparse Hierarchical Adaptive Resolution Policy**.
 
-A clean, responsive template for academic project pages.
+It is a static site with no build step and no third-party requests: one HTML file, one
+stylesheet, one small script, and self-hosted fonts and media. GitHub Pages serves the repository
+root as is (`.nojekyll` turns Jekyll off).
 
+## Layout
 
-Example project pages built using this template are:
-- https://horwitz.ai/probex
-- https://vision.huji.ac.il/probegen
-- https://horwitz.ai/mother
-- https://horwitz.ai/spectral_detuning
-- https://vision.huji.ac.il/ladeda
-- https://vision.huji.ac.il/dsire
-- https://horwitz.ai/podd
-- https://dreamix-video-editing.github.io
-- https://horwitz.ai/conffusion
-- https://horwitz.ai/3d_ads/
-- https://vision.huji.ac.il/ssrl_ad
-- https://vision.huji.ac.il/deepsim
+```
+index.html              page content and metadata
+static/css/style.css    all styling
+static/js/main.js       BibTeX copy, header bar and its section highlight
+static/fonts/           Inter (Latin subset, SIL OFL 1.1, see OFL.txt)
+static/images/          figures (WebP), posters, favicon, social preview
+static/videos/          explainer video
+serve.py                local preview server
+secrets/                original paper PDF and full-size video (git-ignored)
+```
 
+## Preview locally
 
+```bash
+python3 serve.py     # then open http://localhost:8000
+```
 
-## Start using the template
-To start using the template click on `Use this Template`.
+Use this rather than `python3 -m http.server`: Python's built-in server does not answer HTTP range
+requests, so with it you cannot skip forward in the video. `serve.py` handles them, as GitHub Pages
+does.
 
-The template uses html for controlling the content and css for controlling the style. 
-To edit the websites contents edit the `index.html` file. It contains different HTML "building blocks", use whichever ones you need and comment out the rest.  
+## Things you will want to edit
 
-**IMPORTANT!** Make sure to replace the `favicon.ico` under `static/images/` with one of your own, otherwise your favicon is going to be a dreambooth image of me.
+All in `index.html`; each spot has an HTML comment next to it.
 
-## What's New
+| What | Where |
+| --- | --- |
+| Author homepages | the `href` of each name in `<p class="authors">` (and the matching `url` in the JSON-LD block in `<head>`) |
+| Venue | add `<p class="venue">…</p>` under the affiliation line |
+| Paper link | replace the "Paper soon" `<span>` in `<div class="actions">` with a link (arXiv, or a PDF you add under `static/pdfs/`) and add the `citation_pdf_url` meta tag |
+| Code link | replace the "Code soon" `<span>` in `<div class="actions">` with the commented link |
+| Model link | replace the "Model soon" `<span>` in `<div class="actions">` with a link to the checkpoint |
+| BibTeX | `<pre id="bibtex-code">`, plus the `citation_*` meta tags in `<head>` |
 
-- Modern, clean design with better mobile support
-- Improved SEO with proper meta tags and structured data
-- Performance improvements (lazy loading, optimized assets)
-- More Works dropdown
-- Copy button for BibTeX citations
-- Better accessibility
+## Regenerating media
 
-## Components
+The media under `static/` were produced from the files in `secrets/`:
 
-- Teaser video
-- Image carousel
-- YouTube video embedding
-- Video carousel
-- PDF poster viewer
-- BibTeX citation
+```bash
+# Explainer video: 1080p H.264, moov atom first so it streams (56 MB -> 22 MB)
+ffmpeg -i secrets/sharp_1080p_subtitles.mp4 -c:v libx264 -preset slow -crf 26 -pix_fmt yuv420p \
+  -g 60 -c:a aac -b:a 128k -movflags +faststart -map_metadata -1 static/videos/sharp_explainer.mp4
+```
 
-## Customization
+Figures are cropped from the paper PDF.
 
-The HTML file has TODO comments showing what to replace:
+- **Results plot**: pure vector, exported as SVG (command below). The page shows only the success-rate
+  panel of Fig. 3: the SVG keeps the legend and that panel, plus the x-axis labels from under the
+  lower panel, stacked with nested `<svg>` viewports.
+- **Maps figure**: 3D renders with labels on top, rendered at 400 dpi
+  (`pdftoppm -r 400 -x … -y … -W … -H …`), trimmed and saved as WebP.
+- **Teaser**: the *All coarse*, *All fine* and *SHARP* panels of Fig. 1 plus its legend, taken from
+  the vector export of the figure (`pdftocairo -svg`) and laid out side by side. `teaser.svg` is
+  that vector version with the full-resolution renders; it opens when the figure is clicked.
+  `teaser.webp` is a render of it and is what the page displays, because the SVG is 2.6 MB.
 
-- Paper title, authors, institution, conference
-- Links (arXiv, GitHub, etc.)
-- Abstract and descriptions  
-- Videos, images, and PDFs
-- Related works in the dropdown
-- Meta tags for SEO and social sharing
+```bash
+pdftocairo -svg -f 6 -l 6 -x 317 -y 65 -W 246 -H 243 -paperw 246 -paperh 243 paper.pdf fig3.svg
+```
 
-### Meta Tags
-The template includes meta tags for better search engine visibility and social media sharing. These appear in the `<head>` section and help with:
-- Google Scholar indexing
-- Social media previews (Twitter, Facebook, LinkedIn)
-- Search engine optimization
+If a figure changes, update the `width`/`height` attributes on its `<img>` so the page does not
+shift while loading.
 
-Create a 1200x630px social preview image at `static/images/social_preview.png`.
-
-## Tips
-
-- Compress images with [TinyPNG](https://tinypng.com)
-- Use YouTube for large videos (>10MB)  
-- Replace the favicon in `static/images/`
-- Works with GitHub Pages
-
-## Acknowledgments
-Parts of this project page were adopted from the [Nerfies](https://nerfies.github.io/) page.
-
-## Website License
-<a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
+Keep files under 50 MB: GitHub warns above that size and rejects files over 100 MB.

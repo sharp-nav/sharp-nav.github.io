@@ -1,0 +1,10 @@
+# Source material (original paper PDF and full-size video). Only the
+# web-ready copies under static/ are meant to be published.
+secrets/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
