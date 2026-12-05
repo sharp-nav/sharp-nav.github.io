@@ -176,19 +176,18 @@ h3 { margin: 0 0 8px; font-size: 1.0625rem; line-height: 1.35; font-weight: 600;
   display: inline-flex; align-items: center; gap: 8px;
   height: 42px; padding: 0 20px;
   border: 0; border-radius: 999px;
-  background: #363636; color: #fff;
+  background: #e3e6ea; color: var(--ink-2);
   font: inherit; font-size: 1rem; font-weight: 500; line-height: 1; text-decoration: none; white-space: nowrap;
   transition: background-color .15s ease;
 }
 .btn svg { width: 17px; height: 17px; flex: none; }
 .btn svg.logo-color { width: 21px; height: 19.5px; margin: 0 -1px; }
-/* Brand marks keep their own colours on the grey "soon" pills and turn white on dark pills. */
-.btn .logo-arxiv, .btn .logo-github { color: #fff; }
-.btn.is-pending .logo-arxiv { color: #b31b1b; }
-.btn.is-pending .logo-github { color: #181717; }
+/* Light grey pills; brand marks keep their own colours. Links darken on hover, "soon" pills do not. */
+.btn .logo-arxiv { color: #b31b1b; }
+.btn .logo-github { color: #181717; }
 .btn svg.logo-arxiv { width: 18px; height: 18px; }
-.btn:hover { background: #1f2328; color: #fff; }
-.btn.is-pending { background: #e3e6ea; color: #57606a; cursor: default; }
+.btn:hover { background: var(--line-strong); color: var(--ink); }
+.btn.is-pending { color: #57606a; cursor: default; }
 .btn.is-pending:hover { background: #e3e6ea; color: #57606a; }
 .btn .tag {
   margin-left: 1px; padding: 3px 7px; border-radius: 999px;
