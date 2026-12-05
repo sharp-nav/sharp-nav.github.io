@@ -39,8 +39,6 @@ All in `index.html`; each spot has an HTML comment next to it.
 | Author homepages | the `href` of each name in `<p class="authors">` (and the matching `url` in the JSON-LD block in `<head>`) |
 | Venue | add `<p class="venue">…</p>` under the affiliation line |
 | Paper link | replace the "Paper soon" `<span>` in `<div class="actions">` with a link (arXiv, or a PDF you add under `static/pdfs/`) and add the `citation_pdf_url` meta tag |
-| Code link | replace the "Code soon" `<span>` in `<div class="actions">` with the commented link |
-| Model link | replace the "Model soon" `<span>` in `<div class="actions">` with a link to the checkpoint |
 | BibTeX | `<pre id="bibtex-code">`, plus the `citation_*` meta tags in `<head>` |
 
 ## Regenerating media
